@@ -11,8 +11,6 @@
 
   <!--links-->
   <h4>
-    <a href="#preview-">View Demo</a>
-    <span> · </span>
     <a href="#setup--installation-">Installation</a>
   </h4>
   <p>
@@ -24,7 +22,6 @@
 
 ## About the Project 🥱
 <div align="center">
-    <br/><img src="screenshots/RESUME.png" alt="screenshot" /><br/><br/>
     <p align="justify"> 
       A tool which parses information from a resume using natural language processing and finds the keywords, clusters them onto sectors based on their keywords, and shows recommendations, predictions, and analytics to the applicant / recruiter based on keyword matching.
     </p>
@@ -142,15 +139,15 @@ On Windows PowerShell:
 .\.venv\Scripts\Activate.ps1
 ```
 
-2. Install dependencies inside `App`:
+3. Install dependencies inside `App`:
 ```bash
 cd App
 pip install -r requirements.txt
 ```
 
-3. *(Optional)* If using MySQL instead of the built-in SQLite fallback, create a database named `cv` and configure credentials in `App/App.py` (or via `MYSQL_HOST`, `MYSQL_USER`, `MYSQL_PASSWORD`, `MYSQL_DB` environment variables).
+4. *(Optional)* If using MySQL instead of the built-in SQLite fallback, create a database named `cv` and configure credentials in `App/App.py` (or via `MYSQL_HOST`, `MYSQL_USER`, `MYSQL_PASSWORD`, `MYSQL_DB` environment variables).
 
-4. Run `App.py` from inside the `App` folder:
+5. Run `App.py` from inside the `App` folder:
 ```bash
 streamlit run App.py
 ```
@@ -179,68 +176,6 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 - <a href="https://github.com/OmkarPathak/pyresparser">pyresparser</a>
 - <a href="https://streamlit.io/">Streamlit</a>
 
-## Preview 👽
-
-### Client Side
-
-**Main Screen**
-
-![Screenshot](screenshots/user/1-main-screen.png)
-
-**Resume Analysis**
-
-![Screenshot](screenshots/user/2-analysis.jpg)
-
-**Skill Recommendation**
-
-![Screenshot](screenshots/user/3-recom.png)
-
-**Course Recommendation**
-
-![Screenshot](screenshots/user/4-recom.png)
-
-**Tips and Overall Score**
-
-![Screenshot](screenshots/user/5-tipsscore.png)
-
-**Video Recommendation**
-
-![Screenshot](screenshots/user/6-recom.png)
-
-### Feedback
-
-**Feedback Form**
-
-![Screenshot](screenshots/feedback/1-form.png)
-
-**Overall Rating Analysis and Comment History**
-
-![Screenshot](screenshots/feedback/2-analytics.png)
-
-### Admin
-
-**Login**
-
-![Screenshot](screenshots/admin/1-main-screen.png)
-
-**User Count and its data**
-
-![Screenshot](screenshots/admin/2-user-data.png)
-
-**Exported csv file**
-
-![Screenshot](screenshots/admin/3-user-datacsv.png)
-
-**Feedback Data**
-
-![Screenshot](screenshots/admin/4-feed-data.png)
-
-**Pie Chart Analytical Representation of clusters**
-
-![Screenshot](screenshots/admin/5-pieexp.png)
-
-![Screenshot](screenshots/admin/6-piescre.jpg)
-
-![Screenshot](screenshots/admin/7-pielocation.png)
+---
 
 ### Built with 🤍 AI RESUME ANALYZER by Yash
